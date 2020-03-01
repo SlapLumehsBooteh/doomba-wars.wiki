@@ -36,6 +36,19 @@ Level 3 - This will be a variant of Level 2 and may become just the second level
 * Track 3
 * Track 4
 
-
-
-
+## Schedule & Strategy ##
+We are under a 4 week development period and this is the timeline that we currently have set out. This is subject to change once I get the other group members opinions.  
+### Week 4 ###
+_**Tuesday**_
+* The Idea.  
+**_Friday_**
+* Pitches  
+* Group formation  
+* Group information  
+* Game choice  
+### Week 5 ###  
+_**Tuesday/Friday**_
+* Basic(!) assets built  
+* * Player
+* * Level
+* * Scoreboard
