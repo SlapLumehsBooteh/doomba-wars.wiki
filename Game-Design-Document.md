@@ -26,10 +26,11 @@ Level 2 - The first arena with interior walls. Doing this will give the players 
 Level 3 - This will be a variant of Level 2 and may become just the second level overall. This variant will have interior walls but in a different layout with portal doors on each sidewall of the arena. The fun really ramps up here with the player not knowing what door they are going to come out of. They may be being chased by someone and they come out at door 2 where the chasing player comes out at door 3 and gets hit by another player nearby.
 ***
 ## Audio ##
-Music Tracks
+### Music Tracks ###
 * Track 1 -
-* Track 2 -  
-Sound Effects
+* Track 2 -
+
+### Sound Effects ###
 * Track 1
 * Track 2
 * Track 3
