@@ -19,11 +19,11 @@ The players will have the option to sabotage and harass each other through metho
 ## Level Design ##
 Each level will have a slightly varied theme and will be made with the concept in mind that this game is made for a party environment with the idea of plain fun and foolery involved.
 
-Level 1 - Open Arena with 4 bounding walls that will give the level more of a carnage feel as there is nothing for the players to run behind to avoid being harassed. This will also be acting as a test level for development and give the players a level to run around in and test what they can use without obstacles in the way.
+**Level 1** - Open Arena with 4 bounding walls that will give the level more of a carnage feel as there is nothing for the players to run behind to avoid being harassed. This will also be acting as a test level for development and give the players a level to run around in and test what they can use without obstacles in the way.
 
-Level 2 - The first arena with interior walls. Doing this will give the players a slightly more tactical feel. We don’t want to draw away from the fast bassed fun gameplay however so we will develop in a way so a Roomba can’t just camp a room and not die.
+**Level 2** - The first arena with interior walls. Doing this will give the players a slightly more tactical feel. We don’t want to draw away from the fast bassed fun gameplay however so we will develop in a way so a Roomba can’t just camp a room and not die.
 
-Level 3 - This will be a variant of Level 2 and may become just the second level overall. This variant will have interior walls but in a different layout with portal doors on each sidewall of the arena. The fun really ramps up here with the player not knowing what door they are going to come out of. They may be being chased by someone and they come out at door 2 where the chasing player comes out at door 3 and gets hit by another player nearby.
+**Level 3** - This will be a variant of Level 2 and may become just the second level overall. This variant will have interior walls but in a different layout with portal doors on each sidewall of the arena. The fun really ramps up here with the player not knowing what door they are going to come out of. They may be being chased by someone and they come out at door 2 where the chasing player comes out at door 3 and gets hit by another player nearby.
 ***
 ## Audio ##
 ### Music Tracks ###
