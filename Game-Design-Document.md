@@ -1,12 +1,11 @@
 # Game Design Document - Roomba Wars #
 ***
 
-##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-...snip...    
-<a name="headers"/>
-## Headers
+# Table of Contents
+1. [Example](#example)
+2. [Example2](#example2)
+3. [Third Example](#third-example)
+4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
 
 ## Group Members & Tasks: ##
 **Brody Reynolds** - Lead Animator, Assistant Programmer, Documentation, Project Lead & Assistant Audio Developer (Sound Effects).  
