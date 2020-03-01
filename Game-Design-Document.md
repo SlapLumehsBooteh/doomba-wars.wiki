@@ -49,6 +49,34 @@ _**Tuesday**_
 ### Week 5 ###  
 _**Tuesday/Friday**_
 * Basic(!) assets built  
-* * Player
-* * Level
-* * Scoreboard
+  * Player
+  * Level
+  * Scoreboard
+  * Trash
+_**Friday**_
+* Prototype 1 ready for test 1
+* Get feedback  
+### Week 6 ###
+_**Tuesday**_
+* Make changes based on feedback from test 1
+_**Friday**_
+* Assets 70% finished
+  * Player models and two trash models completed
+  * Level 1 completed
+  * Scoreboard completed
+  * Menu UI completed
+  * Game UI completed
+  * 1 music piece and 2 sound effects completed
+* Prototype 2 ready for test
+* Get feedback
+### Week 7 ###
+_**Tuesday**_
+* Make changes based on feedback from Test 2 that are viable time-wise.
+* All assets finalized.
+_**Friday**_
+* Polished as much as possible.
+* Hand in before 11:30 pm.
+### Weeks 4-7 ###
+* Keep changelog up to date.
+* Keep Game Design Document up to date.
+* Keep Asset Build List up to date.
