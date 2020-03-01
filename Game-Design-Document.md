@@ -1,6 +1,13 @@
 # Game Design Document - Roomba Wars #
 ***
 
+##### Table of Contents  
+[Headers](#headers)  
+[Emphasis](#emphasis)  
+...snip...    
+<a name="headers"/>
+## Headers
+
 ## Group Members & Tasks: ##
 **Brody Reynolds** - Lead Animator, Assistant Programmer, Documentation, Project Lead & Assistant Audio Developer (Sound Effects).  
 **Daniel Pope** - Lead UI Developer & Level Concept Artist.  
