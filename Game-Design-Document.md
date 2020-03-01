@@ -2,10 +2,10 @@
 ***
 
 ## Group Members & Tasks: ##
-**Brody Reynolds** - Lead Animator, Assistant Programmer, Documentation, Project Lead & Assistant Audio Developer (Sound Effects).
-**Daniel Pope** - Lead UI Developer & Level Concept Artist.
-**Kent Vuong** -  Lead Audio Developer (Music) & Lead Programmer.
-**Mike Bawdon** - Inspiration Leader, Lead 3D Modeling & Project Creator.
+**Brody Reynolds** - Lead Animator, Assistant Programmer, Documentation, Project Lead & Assistant Audio Developer (Sound Effects).  
+**Daniel Pope** - Lead UI Developer & Level Concept Artist.  
+**Kent Vuong** -  Lead Audio Developer (Music) & Lead Programmer.  
+**Mike Bawdon** - Inspiration Leader, Lead 3D Modeling & Project Creator.  
 ***
 ## Overview ##
 The inspiration for this game comes from a combination of the Hungry Hungry Hippos arcade game where the players objective was to collect the most objects with the hippos heads as well as a cross between Luigi’s mansion with mechanics of using a vacuum while going around the map collecting trash and fighting ghosts.
