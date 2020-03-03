@@ -1,6 +1,7 @@
 **03/03/2020**
 VERSION CHOICE:
 - Final version choice from 2019.2.13f1 to **2019.2.21f1**.
+
 PROBLEMS:
 - Added gitignore scripts and deleted library files.
 - Merging problems for all four of us due to working on one branch.
