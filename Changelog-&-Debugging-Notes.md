@@ -1,2 +1,10 @@
+**03/03/2020**
 VERSION CHOICE:
-Final version choice from 2019.2.13f1 to **2019.2.21f1**.
+- Final version choice from 2019.2.13f1 to **2019.2.21f1**.
+PROBLEMS:
+- Added gitignore scripts and deleted library files.
+- Merging problems for all four of us due to working on one branch.
+- Group decided instead of branching and merging that everyone will work on separate scenes.
+- Mesh colliers with the players weren't working.
+  - This was because the player movement script was setup without being physics based.
+  - Glenn, Mike and Brody fixed by adding objects to work as solo colliders.
