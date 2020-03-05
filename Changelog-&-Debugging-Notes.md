@@ -15,9 +15,9 @@
   - Glenn, Mike and Brody fixed by adding objects to work as solo colliders.
   - Mike went onto fix the rest of the collider problems.
 
-**# 05/03/2020**
+# **05/03/20/20**
 
-**## PROBLEMS**
+## **PROBLEMS:**
 - Spent a long time on the tutorial for getting the FOV script setup but it does work.
   - There are things inside of the script (commented on) that I would like to try and add after version 1.
 - Character rotation Quaternion is on a separate script on my HD that I am experimenting with and it does seem to work.
