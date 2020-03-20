@@ -1,4 +1,4 @@
-# **03/03/20/20**
+# **03/03/2020**
 
 ## **VERSION CHOICE:**
 - Final version choice from 2019.2.13f1 to **2019.2.21f1**.
@@ -20,7 +20,7 @@
   - Glenn, Mike and Brody fixed by adding objects to work as solo colliders.
   - Mike went onto fix the rest of the collider problems.
 
-# **05/03/20/20**
+# **05/03/2020**
 
 ## **PROBLEMS & SOLUTIONS:**
 
@@ -36,7 +36,7 @@
   - The code I acquired use RayCast2D and Physics 2D but we are working in a 3D space. I tried for a couple of hours to 
     get this to work but no luck might have to talk to Gareth or Glenn.
 
-# **07/03/20/20**
+# **07/03/2020**
 
 ## **PROBLEMS:**
 
@@ -47,7 +47,7 @@
     full 
     week of testing while working on extras then I will be happy.
 
-# **10/03/20/20**
+# **10/03/2020**
 
 ## **PROBLEMS & SOLUTIONS:**
 
@@ -81,7 +81,7 @@
     - It now works thank god. There is the problem of it snapping back when the stick is not in use but this will be 
       changed before the final build.
 
-# **13/03/20/20**
+# **13/03/2020**
 
 ## **PROBLEMS & SOLUTIONS:**
 
@@ -112,7 +112,7 @@
         as the Roombas and trash, were fit to scale. This took an hour or two of testing with a friend at home that night 
         but I think it works well now.
 
-# **14/03/20/20**
+# **14/03/2020**
 
 ## **PROBLEMS & SOLUTIONS:**
 **Brody, Daniel, Kent & Mike**
@@ -124,7 +124,7 @@
   - Imported into Unity and the model looks good now but needs to be attached to the player.
 - Lighting on the newly scaled room needs adjusting to fit the size.
 
-# **17/03/20/20 - 19/03/20**
+# **17/03/2020 - 19/03/2020**
 
 ## **PROBLEMS & SOLUTIONS:**
 **Brody**
@@ -139,7 +139,7 @@
   - Had help from Josh McCormick, Gareth, Kent and Glen but I haven't been able to find a solution.
   - All problem solving should be commented out on the script itself to show work.
 
-# **20/03/20/20 - 19/03/20**
+# **20/03/2020**
 
 ## **PROBLEMS & SOLUTIONS:**
 **Brody & Mike**
