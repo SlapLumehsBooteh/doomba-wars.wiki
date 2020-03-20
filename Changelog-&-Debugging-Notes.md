@@ -139,7 +139,7 @@
   - Had help from Josh McCormick, Gareth, Kent and Glen but I haven't been able to find a solution.
   - All problem solving should be commented out on the script itself to show work.
 
-# **17/03/20/20 - 19/03/20**
+# **20/03/20/20 - 19/03/20**
 
 ## **PROBLEMS & SOLUTIONS:**
 **Brody & Mike**
@@ -153,4 +153,5 @@
 - Managed to push through all of his UI to us but the scoreboard at the end isn't connected.
   - Currently 4:12 pm and if we don't get it attached it is no big deal, at least we have shown the concept of wanting one in.
 **Brody**
-- UI needed some aesthetic changes and scaling as it was built for what I can assume to be free aspect which made it look pretty small on normal screens.
+- UI needed some aesthetic changes and scaling as it was built for what I can assume to be free aspect which made it look 
+  pretty small on normal screens.
